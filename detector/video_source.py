@@ -36,9 +36,9 @@ def _try_open(url, timeout_sec=12):
 
 def find_usb_camera():
     """Scan indices 0-4 for first working USB webcam."""
-    for idx in range(5):
+    for idx in [1, 2, 3, 4, 0]:
         try:
-            cap = cv2.VideoCapture(idx, cv2.CAP_DSHOW)
+            cap = cv2.VideoCapture(idx)
             if cap.isOpened():
                 ret, frame = cap.read()
                 if ret and frame is not None and frame.size > 0:

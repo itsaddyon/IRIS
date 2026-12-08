@@ -15,7 +15,7 @@ VIDEO_PATH = 'demo.mp4'
 #    - Quality: 50% (balance speed vs quality)
 #    - FPS limit: 15 (enough for detection, reduces WiFi load)
 # 4. Tap 'Start server' → note IP shown → update below
-VIDEO_IP = 'http://10.170.141.104:8080/video'
+VIDEO_IP = 'http://10.170.141.186:4747/video'
 
 # ─── Model ───────────────────────────────────────────────
 MODEL_PATH = os.path.join('models', 'best.pt')
